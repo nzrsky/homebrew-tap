@@ -2,8 +2,8 @@
 # Lives in the nzrsky/homebrew-tap repository as Casks/cachecleaner.rb.
 # After each release: bump `version`, paste sha256 printed by scripts/release.sh.
 cask "cachecleaner" do
-  version "1.1.1"
-  sha256 "13b6ecf93601f8a3305226061b174b2d25ca571fe4336efbd3775eb2de423e08"
+  version "1.1.2"
+  sha256 "f6abab4f218c2fa2b7c2ec897a5bce1955abd5b9ba4e2696f855083da422623b"
 
   url "https://cachecleaner.nazavtra.com/downloads/CacheCleaner-#{version}.dmg"
   name "CacheCleaner"
