@@ -5,10 +5,10 @@ cask "cachecleaner" do
   version "1.1.1"
   sha256 "13b6ecf93601f8a3305226061b174b2d25ca571fe4336efbd3775eb2de423e08"
 
-  url "https://cachecleaner.app/downloads/CacheCleaner-#{version}.dmg"
+  url "https://cachecleaner.nazavtra.com/downloads/CacheCleaner-#{version}.dmg"
   name "CacheCleaner"
   desc "Finds and deletes developer junk: caches, build folders, runtimes"
-  homepage "https://cachecleaner.app/"
+  homepage "https://cachecleaner.nazavtra.com/"
 
   auto_updates true # ships with Sparkle
   depends_on macos: ">= :monterey"
